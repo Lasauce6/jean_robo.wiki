@@ -1,5 +1,5 @@
 # Preparation
-- **1.)** Install [Python 3.8](https://www.python.org/downloads/release/python-384/), and make sure it is included to your PATH.
+- **1.)** Install [Python 3.8](https://www.python.org/downloads/release/python-385/), and make sure it is included to your PATH.
 - **2.)** In order to obtain an Google API Key (with YouTube Data API v3 activated) follow the Steps 1-3 [here](https://developers.google.com/youtube/v3/getting-started) and then generate a key for the API. This key will later on go to the config file of the bot.
 - **3.)** Set up a discord bot, get the token and invite the bot to your server, by following [this guide](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token). The bot token will later on go to the config file of the bot.
 - **4.)** You need to enable developer mode in your discord client to obtain the channel ID's you want the feed to appear on. Do so by going to your **User settings** -> **Appearance** -> Tick **"Developer Mode"** in the **ADVANCED** tab.
