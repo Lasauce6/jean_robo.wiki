@@ -9,5 +9,5 @@
      - Visit the YouTube channel and then copy the channel from the URL, for example:
        - Going to LinusTechTips gives you this URL in the URL bar of your browser: https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw
        - The channel ID in that case is "UCXuqSBlHAE6Xw-yeJA0Tunw". Copy it.
-     - Some YouTubers hide their channel ID completely and only show their username. In order to obtain the channel ID for them, we have to use this external site: http://johnnythetank.github.io/youtube-channel-name-converter/
+     - Some YouTubers hide their channel ID completely and only show their username. In order to obtain the channel ID for them, we have to use this external site: https://socialnewsify.com/get-channel-id-by-username-youtube/
        - e.g. entering "PewDiePie" into the "Youtube username" field will return "UC-lHJZR3Gqxm24_Vd_AJ5Yw". this is the one you want to copy.
